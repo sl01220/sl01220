@@ -34,12 +34,12 @@ Live in the [CardputerZero app store](https://cardputer.cc) (this list updates i
 <!-- apps:start -->
 | App | Version | What it does |
 |---|---|---|
-| [Optic Suite](https://github.com/zedward856-spec/optic-cardputerzero) | 2.1.22 | A full shell for your CardputerZero: terminal, browser, music, camera and more |
-| [Zero IMX](https://github.com/zedward856-spec/zero-imx-app) | 0.13.3 | Photo network for CardputerZero: shoot, edit, post, follow and message |
-| [Optic Bench](https://github.com/zedward856-spec/optic-bench-cpz) | 0.1.3 | Benchmark CPU, RAM, storage, 2D and GPU, and compare on a shared board |
-| [Zero Net Mon](https://github.com/zedward856-spec/zero-net-mon) | 0.1.17 | Network monitor by port: devices, open ports, Wi-Fi security, USB, live traffic |
-| [Zero Notes](https://github.com/zedward856-spec/zero-notes) | 0.1.6 | Voice notes that turn into text, fully offline on the CardputerZero |
-| [Optic Retro](https://github.com/zedward856-spec/optic-retro) | 0.1.14 | Retro consoles, handhelds and old computers: 85 systems, free homebrew |
+| [Optic Suite](https://github.com/sl01220/optic-cardputerzero) | 2.1.22 | A full shell for your CardputerZero: terminal, browser, music, camera and more |
+| [Zero IMX](https://github.com/sl01220/zero-imx-app) | 0.13.3 | Photo network for CardputerZero: shoot, edit, post, follow and message |
+| [Optic Bench](https://github.com/sl01220/optic-bench-cpz) | 0.1.3 | Benchmark CPU, RAM, storage, 2D and GPU, and compare on a shared board |
+| [Zero Net Mon](https://github.com/sl01220/zero-net-mon) | 0.1.17 | Network monitor by port: devices, open ports, Wi-Fi security, USB, live traffic |
+| [Zero Notes](https://github.com/sl01220/zero-notes) | 0.1.6 | Voice notes that turn into text, fully offline on the CardputerZero |
+| [Optic Retro](https://github.com/sl01220/optic-retro) | 0.1.14 | Retro consoles, handhelds and old computers: 85 systems, free homebrew |
 | Beaker | 0.1.8 | *in review* |
 | Zero Boards | 0.1.0 | *in review* |
 | PN532 | 0.1.0 | *in review* |

@@ -151,7 +151,7 @@ def table(mine, review):
     rows = ["| App | Version | What it does |", "|---|---|---|"]
     for a in mine:
         name = a["title"]
-        src = a.get("source_repo") or ""
+        src = (a.get("source_repo") or "").replace("github.com/zedward856-spec/", "github.com/sl01220/")
         label = f"[{name}]({src})" if src else name
         rows.append(f"| {label} | {a.get('version', '')} | {a.get('summary', '').rstrip('.')} |")
     for pkg, ver in review:
