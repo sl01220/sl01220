@@ -6,7 +6,7 @@
   <img src="media/optic-loading-black.svg" alt="Optic" width="150" align="left">
 </picture>
 
-**sl01220**, also known as **Zedward** (Shawn Liu), builds for **IoT devices** and **Linux desktops**:
+**sl01220** /ˈsloʊl.zoʊ/ (SLOHL-zoh), also known as **Zedward** (Shawn Liu), builds for **IoT devices** and **Linux desktops**:
 tiny handhelds, pocket cyberdecks, and the desktop environments that run on them.
 
 Everything he makes goes out under **Optic**: one eye, one look, black and white, with a single
