@@ -1,3 +1,5 @@
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="media/banner-dark.svg"><source media="(prefers-color-scheme: light)" srcset="media/banner-light.svg"><img src="media/banner-dark.svg" alt="[ OK ] boot log" width="100%"></picture></p>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="media/optic-loading-white.svg">
   <source media="(prefers-color-scheme: light)" srcset="media/optic-loading-black.svg">
@@ -13,41 +15,48 @@ and he'll make it do something it was never meant to.
 
 <br clear="left"/>
 
-## 🖥️ Desktops
+<picture><source media="(prefers-color-scheme: dark)" srcset="media/h-demos-dark.svg"><source media="(prefers-color-scheme: light)" srcset="media/h-demos-light.svg"><img src="media/h-demos-dark.svg" alt="Live demos" height="34"></picture>
 
-- **[Optic DE](https://github.com/zedward856-spec/Optic-DE)**: a small X11 desktop in C:
+<p align="center"><img src="media/demos.webp" alt="Live demos of the CardputerZero apps" width="100%"></p>
+
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="media/h-desktops-dark.svg"><source media="(prefers-color-scheme: light)" srcset="media/h-desktops-light.svg"><img src="media/h-desktops-dark.svg" alt="Desktops" height="34"></picture>
+
+- **[Optic DE](https://github.com/sl01220/Optic-DE)**: a small X11 desktop in C:
   window manager, taskbar, tabbed terminal, file manager and settings. Runs on Debian PCs, a Pi 3
   and even Android.
 
-## 📟 CardputerZero apps
+<picture><source media="(prefers-color-scheme: dark)" srcset="media/h-cpz-dark.svg"><source media="(prefers-color-scheme: light)" srcset="media/h-cpz-light.svg"><img src="media/h-cpz-dark.svg" alt="CardputerZero apps" height="34"></picture>
 
 His apps for the M5Stack CardputerZero, a palm-sized Linux keyboard computer with a 320×170 screen.
-Most are in the [CardputerZero app store](https://cardputer.cc).
+Live in the [CardputerZero app store](https://cardputer.cc) (this list updates itself every day):
 
-| App | What it does |
-|---|---|
-| [Optic Suite](https://github.com/zedward856-spec/optic-cardputerzero) | terminal, browser, music, camera and more in one app |
-| [Zero Net Mon](https://github.com/zedward856-spec/zero-net-mon) | network monitor: devices, ports, Wi-Fi, Bluetooth, USB, live traffic |
-| [Optic Retro](https://github.com/zedward856-spec/optic-retro) | retro consoles and home computers, RetroArch underneath |
-| [Zero Notes](https://github.com/zedward856-spec/zero-notes) | voice notes with on-device speech-to-text |
-| [Zero IMX](https://github.com/zedward856-spec/zero-imx-app) | photo sharing made only for the CardputerZero |
-| [Optic Bench](https://github.com/zedward856-spec/optic-bench-cpz) | CPU, RAM, storage and GPU benchmark |
-| [Zero Boards](https://github.com/zedward856-spec/zero-boards) | 22 board, tile and card games with a tunable AI *(in review)* |
-| [PN532](https://github.com/zedward856-spec/pn532) | read NFC cards with a PN532 *(in review)* |
-| Beaker | a falling-sand chemistry lab you tilt to pour *(in review)* |
+<!-- apps:start -->
+| App | Version | What it does |
+|---|---|---|
+| [Optic Suite](https://github.com/zedward856-spec/optic-cardputerzero) | 2.1.22 | A full shell for your CardputerZero: terminal, browser, music, camera and more |
+| [Zero IMX](https://github.com/zedward856-spec/zero-imx-app) | 0.13.3 | Photo network for CardputerZero: shoot, edit, post, follow and message |
+| [Optic Bench](https://github.com/zedward856-spec/optic-bench-cpz) | 0.1.3 | Benchmark CPU, RAM, storage, 2D and GPU, and compare on a shared board |
+| [Zero Net Mon](https://github.com/zedward856-spec/zero-net-mon) | 0.1.17 | Network monitor by port: devices, open ports, Wi-Fi security, USB, live traffic |
+| [Zero Notes](https://github.com/zedward856-spec/zero-notes) | 0.1.6 | Voice notes that turn into text, fully offline on the CardputerZero |
+| [Optic Retro](https://github.com/zedward856-spec/optic-retro) | 0.1.14 | Retro consoles, handhelds and old computers: 85 systems, free homebrew |
+| Beaker | 0.1.8 | *in review* |
+| Zero Boards | 0.1.0 | *in review* |
+| PN532 | 0.1.0 | *in review* |
+<!-- apps:end -->
 
-## 🔌 Hardware hacks
+<picture><source media="(prefers-color-scheme: dark)" srcset="media/h-hardware-dark.svg"><source media="(prefers-color-scheme: light)" srcset="media/h-hardware-light.svg"><img src="media/h-hardware-dark.svg" alt="Hardware hacks" height="34"></picture>
 
-- **[Zero Link](https://github.com/zedward856-spec/zero-link)**: the CardputerZero's screen on an
-  R36S handheld over USB, with its buttons as keys ([R36S side](https://github.com/zedward856-spec/zero-link-r36s)).
-- **[rtl8851bu-r36s](https://github.com/zedward856-spec/rtl8851bu-r36s)**: a Wi-Fi driver built so
+- **[Zero Link](https://github.com/sl01220/zero-link)**: the CardputerZero's screen on an
+  R36S handheld over USB, with its buttons as keys ([R36S side](https://github.com/sl01220/zero-link-r36s)).
+- **[rtl8851bu-r36s](https://github.com/sl01220/rtl8851bu-r36s)**: a Wi-Fi driver built so
   the R36S can get online.
-- **[Minideck](https://github.com/zedward856-spec/minideck)**: a pocket clamshell cyberdeck with a
+- **[Minideck](https://github.com/sl01220/minideck)**: a pocket clamshell cyberdeck with a
   parametric case.
-- **[Cyberdeck](https://github.com/zedward856-spec/cyberdeck)**: a Pi 3B+ deck with a Nexus 5 as
+- **[Cyberdeck](https://github.com/sl01220/cyberdeck)**: a Pi 3B+ deck with a Nexus 5 as
   its screen and NFC login.
 
-## 🧰 His toolbox
+<picture><source media="(prefers-color-scheme: dark)" srcset="media/h-toolbox-dark.svg"><source media="(prefers-color-scheme: light)" srcset="media/h-toolbox-light.svg"><img src="media/h-toolbox-dark.svg" alt="Toolbox" height="34"></picture>
 
 `C` · `C++` · `Python` · `Kotlin` · `LVGL` · `X11` · `SDL2` · `Linux` · `Raspberry Pi` · `ESP32`
 
