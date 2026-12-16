@@ -40,9 +40,9 @@ Live in the [CardputerZero app store](https://cardputer.cc) (this list updates i
 | [Zero Net Mon](https://github.com/sl01220/zero-net-mon) | 0.1.17 | Network monitor by port: devices, open ports, Wi-Fi security, USB, live traffic |
 | [Zero Notes](https://github.com/sl01220/zero-notes) | 0.1.6 | Voice notes that turn into text, fully offline on the CardputerZero |
 | [Optic Retro](https://github.com/sl01220/optic-retro) | 0.1.14 | Retro consoles, handhelds and old computers: 85 systems, free homebrew |
+| [PN532](https://github.com/sl01220/pn532) | 0.1.0 | Read and write NFC tags with a PN532 on the header, plus a wiring guide |
 | Beaker | 0.1.8 | *in review* |
 | Zero Boards | 0.1.0 | *in review* |
-| PN532 | 0.1.0 | *in review* |
 <!-- apps:end -->
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="media/h-hardware-dark.svg"><source media="(prefers-color-scheme: light)" srcset="media/h-hardware-light.svg"><img src="media/h-hardware-dark.svg" alt="Hardware hacks" height="34"></picture>
