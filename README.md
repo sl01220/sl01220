@@ -35,7 +35,7 @@ Live in the [CardputerZero app store](https://cardputer.cc) (this list updates i
 | App | Version | What it does |
 |---|---|---|
 | [Optic Suite](https://github.com/sl01220/optic-cardputerzero) | 2.1.22 | A full shell for your CardputerZero: terminal, browser, music, camera and more |
-| [Zero IMX](https://github.com/sl01220/zero-imx-app) | 0.13.3 | Photo network for CardputerZero: shoot, edit, post, follow and message |
+| [Zero IMX](https://github.com/sl01220/zero-imx-app) | 0.14.0 | Photo network for CardputerZero: shoot, edit, post, follow and message |
 | [Optic Bench](https://github.com/sl01220/optic-bench-cpz) | 0.1.3 | Benchmark CPU, RAM, storage, 2D and GPU, and compare on a shared board |
 | [Zero Net Mon](https://github.com/sl01220/zero-net-mon) | 0.1.17 | Network monitor by port: devices, open ports, Wi-Fi security, USB, live traffic |
 | [Zero Notes](https://github.com/sl01220/zero-notes) | 0.1.6 | Voice notes that turn into text, fully offline on the CardputerZero |
