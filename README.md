@@ -43,6 +43,7 @@ Live in the [CardputerZero app store](https://cardputer.cc) (this list updates i
 | [PN532](https://github.com/sl01220/pn532) | 0.1.0 | Read and write NFC tags with a PN532 on the header, plus a wiring guide |
 | [Zero Boards](https://github.com/sl01220/zero-boards) | 0.1.0 | 22 board, tile and card games with a tunable AI: chess, mahjong, go and more |
 | Beaker | 0.1.8 | Falling-sand chemistry lab: pour, heat, stir, tilt and watch real reactions |
+| Zero Punch | 0.1.0 | *in review* |
 | Tripmine | 0.1.0 | *in review* |
 | Matrix Client | 0.1.1 | *in review* |
 <!-- apps:end -->
