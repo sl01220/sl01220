@@ -47,7 +47,6 @@ Live in the [CardputerZero app store](https://cardputer.cc) (this list updates i
 | [Tripmine](https://github.com/sl01220/tripmine) | 0.1.0 | A toy tripwire made of Wi-Fi: walk through the signal and it goes boom |
 | [Zero Punch](https://github.com/sl01220/zero-punch) | 0.1.0 | Punch the air. Rex the boxer scores it, then insults you out loud |
 | [Sandeviscam](https://github.com/sl01220/sandeviscam) | 0.3.0 | Slow time down and leave a rainbow trail of yourself, live on the camera |
-| Sin Zero | 0.4.5 | *in review* |
 <!-- apps:end -->
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="media/h-hardware-dark.svg"><source media="(prefers-color-scheme: light)" srcset="media/h-hardware-light.svg"><img src="media/h-hardware-dark.svg" alt="Hardware hacks" height="34"></picture>
