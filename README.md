@@ -43,11 +43,11 @@ Live in the [CardputerZero app store](https://cardputer.cc) (this list updates i
 | [PN532](https://github.com/sl01220/pn532) | 0.1.0 | Read and write NFC tags with a PN532 on the header, plus a wiring guide |
 | [Zero Boards](https://github.com/sl01220/zero-boards) | 0.1.0 | 22 board, tile and card games with a tunable AI: chess, mahjong, go and more |
 | Beaker | 0.1.8 | Falling-sand chemistry lab: pour, heat, stir, tilt and watch real reactions |
-| Sin Zero | 0.4.4 | *in review* |
+| [Matrix Client](https://github.com/sl01220/matrix-client) | 0.1.1 | Encrypted Matrix chat in glowing green, on the CPZ's own screen and keyboard |
+| Sin Zero | 0.4.5 | *in review* |
 | Sandeviscam | 0.3.0 | *in review* |
 | Zero Punch | 0.1.0 | *in review* |
 | Tripmine | 0.1.0 | *in review* |
-| Matrix Client | 0.1.1 | *in review* |
 <!-- apps:end -->
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="media/h-hardware-dark.svg"><source media="(prefers-color-scheme: light)" srcset="media/h-hardware-light.svg"><img src="media/h-hardware-dark.svg" alt="Hardware hacks" height="34"></picture>
