@@ -17,6 +17,7 @@ TITLES = {
     "desktops": "Desktops",
     "cpz": "CardputerZero apps",
     "demos": "Live demos",
+    "more": "More apps",
     "hardware": "Hardware hacks",
     "toolbox": "Toolbox",
 }

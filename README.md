@@ -50,12 +50,25 @@ Live in the [CardputerZero app store](https://cardputer.cc) (this list updates i
 | [Sin Zero](https://github.com/sl01220/sin-zero) | 0.4.5 | Music player with 3D headphone sound and endless music made on the device |
 <!-- apps:end -->
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="media/h-more-dark.svg"><source media="(prefers-color-scheme: light)" srcset="media/h-more-light.svg"><img src="media/h-more-dark.svg" alt="More apps" height="34"></picture>
+
+- **[Breach_OS](https://github.com/sl01220/Breach_OS)**: cyberpunk firmware for the original
+  M5Stack Cardputer, with a Breach Protocol hacking game, SSH, a voice recorder and file tools.
+- **[Sonar](https://github.com/sl01220/sonar)**: measures distances with sound on the CardputerZero,
+  using only its own speaker and microphone.
+- **[Optic Music](https://github.com/sl01220/optic-music)**: an Android music player with a glass
+  look, an EQ and widgets.
+- **[Breach Protocol](https://github.com/sl01220/pi_breach)**: the hacking minigame from
+  Cyberpunk 2077, remade for the Raspberry Pi.
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="media/h-hardware-dark.svg"><source media="(prefers-color-scheme: light)" srcset="media/h-hardware-light.svg"><img src="media/h-hardware-dark.svg" alt="Hardware hacks" height="34"></picture>
 
 - **[Zero Link](https://github.com/sl01220/zero-link)**: the CardputerZero's screen on an
   R36S handheld over USB, with its buttons as keys ([R36S side](https://github.com/sl01220/zero-link-r36s)).
 - **[rtl8851bu-r36s](https://github.com/sl01220/rtl8851bu-r36s)**: a Wi-Fi driver built so
   the R36S can get online.
+- **[Battery pack](https://github.com/sl01220/cpz-battery-pack)**: a 3D-printed 4200 mAh battery
+  that snaps onto the back of the CardputerZero.
 - **[Minideck](https://github.com/sl01220/minideck)**: a pocket clamshell cyberdeck with a
   parametric case.
 - **[Cyberdeck](https://github.com/sl01220/cyberdeck)**: a Pi 3B+ deck with a Nexus 5 as
